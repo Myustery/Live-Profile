@@ -271,3 +271,5 @@ http://192.168.3.10:35455/douyin/rid/110772432665?stream=flv
 http://192.168.3.10:35455/douyin/rid/55472981505?stream=flv
 #EXTINF:-1 tvg-name="玩机器CSGO" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/mosaic-legacy_2eb9200074ed7daa6e3a7.jpeg?from=3067671334" group-title="游戏",玩机器CSGO
 http://192.168.3.10:35455/douyin/rid/67876457927?stream=flv
+#EXTINF:-1 tvg-name="张菲儿chokii" tvg-logo="https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_8a0801a1f6a822057ea0a78242a6688c.jpeg?from=3067671334" group-title="颜值",张菲儿chokii
+http://192.168.3.10:35455/douyin/rid/19331392713?stream=flv
