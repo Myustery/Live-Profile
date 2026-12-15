@@ -299,3 +299,5 @@ http://192.168.3.10:35455/douyin/rid/86057105907?stream=flv
 http://192.168.3.10:35455/douyin/rid/589221499685?stream=flv
 #EXTINF:-1 tvg-name="魏莫子" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_e246df82f2ec2ab7f428bfe35ec271ca.jpeg?from=3067671334" group-title="颜值",魏莫子
 http://192.168.3.10:35455/douyin/rid/882376281639?stream=flv
+#EXTINF:-1 tvg-name="Fairy卓" tvg-logo="https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_98330d2399d7e3e4e8a14397c1ca339a.jpeg?from=3067671334" group-title="颜值",Fairy卓
+http://192.168.3.10:35455/douyin/rid/420577053418?stream=flv
