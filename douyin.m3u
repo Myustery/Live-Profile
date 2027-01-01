@@ -329,3 +329,5 @@ http://192.168.3.10:35455/douyin/rid/923818492569?stream=flv
 http://192.168.3.10:35455/douyin/rid/989112360666?stream=flv
 #EXTINF:-1 tvg-name="菲菲725" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_7cd0df66f7c122a6f8c0526e885d1169.jpeg?from=3067671334" group-title="舞蹈",菲菲725
 http://192.168.3.10:35455/douyin/rid/855452915365?stream=flv
+#EXTINF:-1 tvg-name="安若" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_bac63e6f9effe5605e38cd3813784e90.jpeg?from=3067671334" group-title="颜值",安若
+http://192.168.3.10:35455/douyin/rid/53920356886?stream=flv
